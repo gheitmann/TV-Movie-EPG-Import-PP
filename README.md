@@ -1,5 +1,13 @@
 # TV Movie EPG Import++
 
+## Original project
+
+- Original repository: https://github.com/Scrounger/Tv-Movie-EPG-Import-plus-plus
+- Original author(s): Scrounger
+- Licence: GNU General Public License v2.0 (see LICENSE).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 [![MP AnyCPU](https://img.shields.io/badge/MP-AnyCPU-blue?logo=windows&logoColor=white)](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP/releases)
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP/build.yml?logo=github)](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP/actions)
 [![GitHub](https://img.shields.io/github/license/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP?color=blue)](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP/blob/master/LICENSE)
